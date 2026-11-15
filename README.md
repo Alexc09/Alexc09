@@ -7,7 +7,7 @@
   <a href="https://huggingface.co/alexc09"><img src="https://img.shields.io/badge/Hugging%20Face-alexc09-FFD21E?style=flat-square&logo=huggingface&logoColor=000" /></a>
 </p>
 
-### What I've built
+### Some things I've built
 
 | Project | What it does |
 |---|---|
