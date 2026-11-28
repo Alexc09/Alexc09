@@ -1,5 +1,5 @@
 <h1 align="center">Alex Chien</h1>
-<p align="center">Building LLM agents that act in the real world.<br/>NUS Computer Science · Singapore</p>
+<p align="center">Building on-device consumer AI<br/>NUS Computer Science · Singapore</p>
 
 <p align="center">
   <a href="https://rawthoughts.blog"><img src="https://img.shields.io/badge/Blog-rawthoughts.blog-111?style=flat-square" /></a>
