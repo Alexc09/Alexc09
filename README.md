@@ -14,6 +14,7 @@ Small language models that run entirely on the phone: private, offline, no serve
 
 - **[holo](https://www.useholo.app)**: AI note taker. On-device transcription, speaker diarization, and summaries in 6 languages from a [fine-tuned Qwen3.5-0.8B](https://huggingface.co/alexc09/Qwen3.5-0.8B-Tags-Gist-Summary).
 - **[Suzu](https://usesuzu.com)**: music player that tags each song's style, mood, tempo and key with on-device AI, finds songs that sound alike, shows live chords as the song plays, and has 11 real-time audio effects such as reverb and 8D.
+- **[Suzu Transcribe](https://transcribe.usesuzu.com)**: web app that turns a song into sheet music, one staff per instrument. Plays the score in the browser, flags the bars it is unsure about, and exports to PDF, MuseScore, MusicXML and MIDI. [How it works](https://x.com/0x_chien/status/2133855782324334814) · [open-source sound engine](https://github.com/Alexc09/suzu-transcribe-engine).
 - **[PhoneAgent](https://huggingface.co/collections/alexc09/phoneagent)**: on-device assistant that calls 18 phone tools to search your messages, email and calendar, look up contacts, set reminders and draft replies. Fine-tuned 350M to 1.7B models.
 
 ### Some things I've built
@@ -21,7 +22,7 @@ Small language models that run entirely on the phone: private, offline, no serve
 | Project | What it does |
 |---|---|
 | **AEGIS: LLM attack-path agents** · [paper (arXiv)](https://arxiv.org/abs/2601.22720) | Multi-agent system for the Singapore Armed Forces that discovers and validates exploit chains with LLMs. Runs 100+ step attack paths. 
-| **AI-safety classifier** · [model (Hugging Face)](https://huggingface.co/alexc09/MiniLM-L12-H384-uncased_Nvidia-Aegis-AI-Safety) | Open-source harmful-content classifier, 220,000+ downloads.
+| **AI-safety small language model** · [model (Hugging Face)](https://huggingface.co/alexc09/MiniLM-L12-H384-uncased_Nvidia-Aegis-AI-Safety) | Open-source harmful-content classifier, 220,000+ downloads.
 | **Aggregate** | Startup on a US$25K AWS grant: browser agents collecting from 50+ sources daily (~98% success) into personalized digests. |
 | **Straits Cipher: historical archives RAG** · [demo video](https://youtu.be/I2_FPGli96Y) · [repo](https://github.com/kiritowu/ai-history-hackathon) | Citation-backed Q&A over ~7,000 colonial archive pages: OCR + hybrid-search RAG, ingested in ~30 min at US$0.82 per 1,000 pages with parallel vLLM on burstable GPUs. Team of 3. |
 
