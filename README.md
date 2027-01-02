@@ -10,7 +10,7 @@
 
 ### Now: Device, on-device consumer AI
 
-Small language models that run entirely on the phone: private, offline, no server. Building end-to-end pipelines from synthetic data generation to fine-tuning (full and LoRA), hyperparameter sweeps, LLM-as-judge evaluation, quantization (GGUF, LiteRT-LM int8) and on-device inference on phone CPUs and GPUs. 4 open-source models, 12,000+ Hugging Face downloads.
+AI models that run entirely on the phone: private, offline, no server. Building end-to-end pipelines from synthetic data generation to fine-tuning (full and LoRA), hyperparameter sweeps, LLM-as-judge evaluation, quantization (GGUF, LiteRT-LM int8) and on-device inference on phone CPUs and GPUs. 4 open-source models, 12,000+ Hugging Face downloads.
 
 - **[holo](https://www.useholo.app)**: AI note taker. On-device transcription, speaker diarization, and summaries in 6 languages from a [fine-tuned Qwen3.5-0.8B](https://huggingface.co/alexc09/Qwen3.5-0.8B-Tags-Gist-Summary).
 - **[Suzu](https://usesuzu.com)**: music player that tags each song's style, mood, tempo and key with on-device AI, finds songs that sound alike, shows live chords as the song plays, and has 11 real-time audio effects such as reverb and 8D.
